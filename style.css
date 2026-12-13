@@ -20,6 +20,14 @@ header {
     grid-template-rows: 1;
     background-image: url(paper.webp);
 }
+@keyframes spin {
+    0% {
+        transform: rotate(1, 1, 1, 0deg);
+    }
+    100% {
+        transform: rotate(1, 1, 1, 360deg);
+    }
+}
 
 #altynsarin img{
     width: 100%;
@@ -42,7 +50,7 @@ header {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 0.1fr 1fr;
     gap: 10px;
-    background: linear-gradient(45deg,  black, #3173DD, #00B3D1);
+    background: linear-gradient(45deg,  black, #3173DD 75%, #00B3D1 95%);
 }
 
 .title{
@@ -53,9 +61,19 @@ header {
 #videos video{
     width: 100%;
     height: 90%;
+    opacity: 2%;
+    transition: all 1s;
+}
+
+#videos video:hover{
+    opacity: 100%;
 }
 
 #videos h2{
     height: 10%;
     margin: 0;
+}
+
+*{
+    font-family: 'Playfair Display';
 }
